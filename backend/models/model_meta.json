@@ -1,0 +1,26 @@
+{
+  "version": "sklearn-20261204-193308",
+  "category_model": "LogisticRegression (baseline)",
+  "urgency_model": "LogisticRegression (baseline)",
+  "dataset_rows": 4000,
+  "results": {
+    "category": {
+      "best_model": "LogisticRegression (baseline)",
+      "test": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "urgency": {
+      "best_model": "LogisticRegression (baseline)",
+      "test": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  }
+}

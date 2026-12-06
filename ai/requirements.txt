@@ -1,0 +1,4 @@
+# AI scripts run in the SAME virtual environment as the backend (backend/requirements.txt).
+# Only needed for the optional transformer script (use Google Colab):
+transformers
+torch
